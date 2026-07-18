@@ -1,0 +1,115 @@
+.container {
+    width: 100%;
+    height: 100vw;
+    background-color: rgb(25, 93, 195);
+}
+
+.cabecalho {
+    background-color: rgb(3, 35, 95);
+    color: azure;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 75px;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 50px;
+}
+
+.pessoas_vitrine {
+    width: 100%;
+}
+
+.pessoas_vitrine ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-left: 15px;
+}
+
+.pessoas_vitrine ul .pessoa_tag {
+    margin: 0 7px 0 0;
+}
+
+.menu_container {
+    width: 600px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Esconde o menu por padrão */
+.menu-oculto {
+    display: none;
+}
+
+/* Classe que vamos adicionar com JavaScript para mostrar o menu */
+.menu-oculto.mostrar {
+    display: block;
+}
+
+/* Estilos básicos para deixar o menu bonito */
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li a {
+    display: block;
+    padding: 10px;
+    background: #f4f4f4;
+    text-decoration: none;
+    color: #333;
+}
+.aba_cadastro{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.fechar_btn{
+    position: relative;
+    z-index: +2;
+}
+.dash_board{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+.dash_board div{
+    width: 90%;
+    height: 100vh;
+    display: flex;
+    flex-direction:row;
+    margin-top: 15px;
+    background-color: #0F076B ;
+    align-self: center;
+    justify-self: center;
+    border-radius: 10px;
+    border: solid #000043 2px;
+}
+.dash_board .grafico_div{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+.dash_board .transacao_div{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+}
+.dash_board .transacao_div table{
+    width: 80%;
+}
+.dash_board .transacao_div table thead tr{
+    display: flex;
+    justify-content: space-between;
+}
+.dash_board .transacao_div table tbody tr{
+    display: flex;
+    justify-content: space-between;
+}
+

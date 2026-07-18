@@ -1,0 +1,79 @@
+.section_container{
+position: fixed;
+z-index: 1;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* Cor preta com 50% de transparência */
+ 
+}
+.popbox{
+ display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      position: fixed;
+    margin-top: 200px;
+    margin-left: 400px;
+}
+.dados_container{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-evenly;
+    height: 200px;
+}
+.section_container .dados_container .botao_cadastro{
+    border: 0.5px black solid;
+    border-radius: 2px;
+    background-color: white;
+}
+.section_container .dados_container .botao_cadastro:hover{
+    background-color: gray;
+    padding: 0 0.5px 0 0.5px;
+}
+.section_container .dados_container .botao_fechar{
+    border: 0.5px black solid;
+    border-radius: 2px;
+    background-color: rgb(223, 24, 24);
+}
+.section_container .dados_container .botao_fechar:hover{
+    background-color: gray;
+    padding: 0 0.5px 0 0.5px;
+    box-shadow: inset;
+}
+
+.tabela_pessoas table{
+       width: 400px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.tabela_pessoas table thead{
+    width: 100%;
+}
+.tabela_pessoas table thead tr{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.tabela_pessoas table tbody{
+    width: 100%;
+}
+.tabela_pessoas table tbody tr{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.tabela_pessoas table tbody tr td{
+    width: 50px;
+}
+
+
